@@ -13,7 +13,7 @@ Ik heb alle component wat als hoofdbox dient, section-(component naam) benoemd.
 
 <img width="300" alt="Screenshot 2022-12-15 at 20 21 21" src="https://user-images.githubusercontent.com/106346778/207948506-e2cd0c53-9803-4a21-aa0c-5116f3e11717.png">
 
-De code was niet helemaal dry, dus ik heb deze geheel doorlopen en vooral gekeken of de html code in lijn is met de css code. Ten slot heb ik de media query toegepast. De navigatie bar verplaatst bij een max-width van 70em naar de bovenzijde van de pagina. 
+De code was niet helemaal dry, dus ik heb deze geheel doorlopen en vooral gekeken of de html code in lijn is met de css code. Ten slot heb ik de media query toegepast. De navigatie bar verplaatst bij een max-width van 70em naar de bovenzijde van de pagina, door de width op 100% en height op 20%
 
 
 <img width="332" alt="Screenshot 2022-12-15 at 20 28 18" src="https://user-images.githubusercontent.com/106346778/207949732-cfb84a14-e9a6-4f39-b3ea-f1276d9239c9.png">
